@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚔️ Quest Overlay</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P:wght@400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="quest-window" id="questWindow">
+        <!-- Header -->
+        <div class="quest-header">
+            <h1>⚔️ QUEST LOG ⚔️</h1>
+            <div class="window-controls">
+                <button id="minimizeBtn" class="control-btn">−</button>
+                <button id="dragHandle" class="control-btn">≡</button>
+            </div>
+        </div>
+
+        <!-- Control Panel -->
+        <div class="control-panel">
+            <button id="addQuestBtn" class="btn btn-add">➕ Add Quest</button>
+            <button id="exportBtn" class="btn btn-export">📊 Export</button>
+            <button id="toggleOverlayBtn" class="btn btn-toggle">📌 Overlay Mode</button>
+        </div>
+
+        <!-- Quest List -->
+        <div class="quest-list" id="questList">
+            <!-- Tasks will be dynamically inserted here -->
+        </div>
+    </div>
+
+    <!-- Add Quest Modal -->
+    <div class="modal" id="addQuestModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Add New Quest</h2>
+                <span class="close" id="closeModal">&times;</span>
+            </div>
+            <form id="addQuestForm">
+                <div class="form-group">
+                    <label for="questTitle">Quest Title:</label>
+                    <input type="text" id="questTitle" required>
+                </div>
+                <div class="form-group">
+                    <label for="questDesc">Task Description:</label>
+                    <input type="text" id="questDesc" required>
+                </div>
+                <div class="form-group">
+                    <label for="questTarget">Target Progress:</label>
+                    <input type="number" id="questTarget" value="1" min="1" required>
+                </div>
+                <button type="submit" class="btn btn-add">Add Quest</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
